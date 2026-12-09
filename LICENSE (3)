@@ -1,0 +1,85 @@
+LUMIRA PROPRIETARY SOURCE-AVAILABLE LICENSE
+Version 1.0
+
+Copyright (c) 2026 Azy Development. All rights reserved.
+
+"Software" means Lumira (the Discord music bot and web dashboard), including
+all source code, assets, emojis, fonts supplied by the Licensor, documentation,
+and any other file in this repository. "Licensor" means Azy Development.
+"You" means any person or entity using or accessing the Software.
+
+1. OWNERSHIP
+   The Software is and remains the sole property of the Licensor. This license
+   grants permission to use the Software only as described below. It transfers
+   no ownership and no intellectual property rights of any kind. Nothing in
+   this license makes You an owner, co-owner, author, or creator of the
+   Software or any part of it.
+
+2. WHAT YOU MAY DO
+   Subject to this license, You may:
+   a) read and study the source code;
+   b) run an unmodified copy of the Software for Your own personal,
+      non-commercial use, configured only through the provided .env file and
+      the in-product settings;
+   c) fork the repository on GitHub, as the GitHub Terms of Service allow,
+      strictly for viewing and for proposing changes back to the Licensor.
+      A fork stays subject to this license in full.
+
+3. WHAT YOU MAY NOT DO
+   Without the Licensor's prior written permission, You may not:
+   a) modify, edit, translate, adapt, or alter the Software in any way,
+      including its code, text, design, name, branding, emojis, or assets;
+   b) create derivative works or build any product or service based on it;
+   c) claim, state, imply, or let others believe that You own, wrote, or
+      created the Software, or present it under a different name or brand;
+   d) remove, hide, or change any copyright notice, license text, credit, or
+      attribution in the Software or its documentation;
+   e) copy, redistribute, re-upload, publish, sublicense, sell, rent, lease,
+      or otherwise make the Software available to others, in whole or in part,
+      whether free or paid;
+   f) use the Software, or any part of it, for any commercial purpose,
+      including running it as a paid, premium, or advertising-supported
+      service, or selling access, codes, or features;
+   g) host the Software as a public bot or service for third parties without
+      written permission;
+   h) use the Software or its contents to train, fine-tune, or evaluate any
+      machine learning or AI model;
+   i) decompile, reverse engineer, or circumvent any restriction or
+      premium/licensing check in the Software;
+   j) use the Licensor's name, logo, or mascot to endorse or promote anything.
+
+4. ATTRIBUTION
+   Any permitted copy of the Software must keep this license file and all
+   notices intact and unchanged.
+
+5. TERMINATION
+   This license ends automatically, without notice, if You break any of its
+   terms. When it ends, You must stop using the Software and delete every copy
+   You hold. The Licensor may also seek any remedy available under law,
+   including injunctions and damages, and may file takedown notices (including
+   under the DMCA) against any repository, bot, or website that breaches this
+   license.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN CONTRACT, TORT, OR OTHERWISE, ARISING FROM OR IN
+   CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+8. THIRD-PARTY COMPONENTS
+   Third-party libraries and fonts (such as Poppins, SIL Open Font License)
+   remain under their own licenses. This license does not apply to them.
+
+9. GENERAL
+   If any part of this license is found unenforceable, the rest stays in
+   effect. The Licensor's failure to enforce a term is not a waiver of it. The
+   Licensor may grant permission or a separate license in writing; such
+   permission is valid only if signed or sent by the Licensor directly. This
+   license is governed by the laws of the jurisdiction where the Licensor
+   resides.
+
+By using, copying, or accessing the Software, You accept these terms.

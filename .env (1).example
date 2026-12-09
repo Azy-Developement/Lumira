@@ -1,0 +1,31 @@
+# ---------- Discord ----------
+TOKEN=your_bot_token
+CLIENT_ID=your_application_id
+PREFIX=!                       # default prefix (each server can change it)
+SUPPORT_URL=                   # optional: support server invite, shown in /help and /premium
+OWNER_IDS=                     # comma separated user IDs of the bot owners: /owner tools (maintenance, bans...) and /premium grant|genkey. Empty = the application owner
+
+# ---------- Lavalink v4 ----------
+# One node here. Two public backup nodes are added automatically (LAVALINK_FALLBACKS=false to disable).
+LAVALINK_HOST=lavalink.example.com
+LAVALINK_PORT=443
+LAVALINK_PASSWORD=youshallnotpass
+LAVALINK_SECURE=true
+# Several nodes instead:
+# LAVALINK_NODES=[{"id":"n1","host":"a.com","port":443,"authorization":"pass","secure":true},{"id":"n2","host":"b.com","port":2333,"authorization":"pass","secure":false}]
+
+# ---------- Database + dashboard ----------
+MONGODB_URI=mongodb://127.0.0.1:27017/lumira
+# Developer Portal -> OAuth2: copy the client secret and add <DASHBOARD_URL>/auth/callback as a redirect
+CLIENT_SECRET=your_oauth2_client_secret
+DASHBOARD_URL=http://localhost:3000
+SESSION_SECRET=long_random_string   # node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+PORT=3000
+BOT_NAME=Lumira
+# TRUST_PROXY=1                     # when behind nginx / Cloudflare
+
+# ---------- Optional ----------
+# FREE_PREMIUM=true      # unlock every premium feature for every server (demos / testing)
+# LIVE_REFRESH_MS=10000  # how often the now-playing card refreshes (min 5000)
+# AUTO_DEPLOY=false      # don't register slash commands on start
+# AUTO_EMOJIS=false      # don't upload assets/emojis on start
